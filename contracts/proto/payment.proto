@@ -1,0 +1,6 @@
+syntax = "proto3";
+
+package payment.v1;
+
+service PaymentService {
+}

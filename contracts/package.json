@@ -1,0 +1,28 @@
+{
+  "name": "@yrarami-teacinema/contracts",
+  "version": "1.2.8",
+  "description": "Protobufs for the TeaCinema project",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "generate": "protoc -I proto proto/*.proto --ts_proto_out=gen/ts --ts_proto_opt=nestJs=true,package=omit"
+  },
+  "files": [
+    "gen",
+    "proto",
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@nestjs/microservices": "^11.1.11",
+    "rxjs": "^7.8.2",
+    "ts-proto": "^2.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3"
+  }
+}

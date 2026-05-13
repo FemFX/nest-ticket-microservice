@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@nestjs/config": "^4.0.3",
+    "@nestjs/microservices": "^11.1.13",
+    "@nestjs/mongoose": "^11.0.4",
+    "@yrarami-teacinema/common": "^1.1.7",
+    "@yrarami-teacinema/contracts": "^1.2.8",
+    "mongoose": "^9.1.6"
+  },
+  "devDependencies": {
+    "@yrarami-teacinema/core": "^1.0.3"
+  }
+}

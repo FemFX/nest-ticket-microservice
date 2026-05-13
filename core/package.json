@@ -1,0 +1,24 @@
+{
+  "name": "@yrarami-teacinema/core",
+  "version": "1.0.3",
+  "description": "Core library for Teacinema",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "ISC",
+  "keywords": [],
+  "author": {
+    "name": "Ivan",
+    "email": "admin@teacoder.ru"
+  },
+  "peerDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^5.2.2"
+  },
+  "exports": {
+    "./prettier": "./src/prettier.config.mjs"
+  }
+}
